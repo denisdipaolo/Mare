@@ -1,4 +1,4 @@
-# Mare
+# 🌊 Mare
 
 A native SwiftUI meditation timer for iPhone, iOS 17 or newer. No account, external dependencies or network service. The included audio files are the selected bowls.
 
